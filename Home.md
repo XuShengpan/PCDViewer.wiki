@@ -9,8 +9,8 @@ Download address:
   PCDViewer-3.3-Ubuntu:  https://download.csdn.net/download/Jacky_546287052/19752556
 
 
-Notes: 
-Shortcut keys: 
+Notes:  
+Shortcut keys:  
    S/s   enlarge/reduce PointSize  
    P/p   pan (move) quickly/slowly  
    Z/z   zoom quickly/slowly  
